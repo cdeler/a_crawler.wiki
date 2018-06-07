@@ -2,7 +2,7 @@ To prepare your local dev env you should folow these steps:
 
 install virtualenv, pip and python3-dev. On Ubuntu you might do something like this:
 ```
-sudo apt install python-pip python-virtualenv python3-dev
+sudo apt install python-pip virtualenv python3-dev
 ```
 
 create your own virtual environment:
